@@ -1,0 +1,116 @@
+{
+  "benchmark_version": "comparative_grasp_benchmark.v1",
+  "conditions": [
+    "no-feedback",
+    "raw-contact",
+    "feature-vector",
+    "semantics"
+  ],
+  "episode_count": 6,
+  "condition_summaries": {
+    "no-feedback": {
+      "episode_count": 6,
+      "control_performance": {
+        "success_rate": 0.0,
+        "mean_peak_slip_excursion": 0.710576,
+        "mean_final_pose_error": 0.252729,
+        "mean_grip_effort_integral": 0.327,
+        "mean_contact_loss_count": 0.0
+      },
+      "recovery": {
+        "median_recovery_latency_us": null,
+        "p90_recovery_latency_us": null,
+        "failure_to_recover_rate": 1.0
+      },
+      "transfer": {
+        "seen_success_rate": 0.0,
+        "unseen_success_rate": 0.0,
+        "seen_median_recovery_latency_us": null,
+        "unseen_median_recovery_latency_us": null,
+        "generalization_gap": 0.0
+      },
+      "latency": {
+        "mean_observation_latency_us": 0.0,
+        "max_observation_latency_us": 0
+      }
+    },
+    "raw-contact": {
+      "episode_count": 6,
+      "control_performance": {
+        "success_rate": 0.0,
+        "mean_peak_slip_excursion": 0.551156,
+        "mean_final_pose_error": 0.236728,
+        "mean_grip_effort_integral": 0.346054,
+        "mean_contact_loss_count": 0.0
+      },
+      "recovery": {
+        "median_recovery_latency_us": null,
+        "p90_recovery_latency_us": null,
+        "failure_to_recover_rate": 1.0
+      },
+      "transfer": {
+        "seen_success_rate": 0.0,
+        "unseen_success_rate": 0.0,
+        "seen_median_recovery_latency_us": null,
+        "unseen_median_recovery_latency_us": null,
+        "generalization_gap": 0.0
+      },
+      "latency": {
+        "mean_observation_latency_us": 1000.0,
+        "max_observation_latency_us": 1000
+      }
+    },
+    "feature-vector": {
+      "episode_count": 6,
+      "control_performance": {
+        "success_rate": 0.0,
+        "mean_peak_slip_excursion": 0.497814,
+        "mean_final_pose_error": 0.208569,
+        "mean_grip_effort_integral": 0.364505,
+        "mean_contact_loss_count": 0.0
+      },
+      "recovery": {
+        "median_recovery_latency_us": 100000,
+        "p90_recovery_latency_us": 100000,
+        "failure_to_recover_rate": 0.833333
+      },
+      "transfer": {
+        "seen_success_rate": 0.0,
+        "unseen_success_rate": 0.0,
+        "seen_median_recovery_latency_us": null,
+        "unseen_median_recovery_latency_us": 100000,
+        "generalization_gap": 0.0
+      },
+      "latency": {
+        "mean_observation_latency_us": 3000.0,
+        "max_observation_latency_us": 3000
+      }
+    },
+    "semantics": {
+      "episode_count": 6,
+      "control_performance": {
+        "success_rate": 1.0,
+        "mean_peak_slip_excursion": 0.327979,
+        "mean_final_pose_error": 0.016155,
+        "mean_grip_effort_integral": 0.466497,
+        "mean_contact_loss_count": 0.0
+      },
+      "recovery": {
+        "median_recovery_latency_us": 75000.0,
+        "p90_recovery_latency_us": 250000,
+        "failure_to_recover_rate": 0.0
+      },
+      "transfer": {
+        "seen_success_rate": 1.0,
+        "unseen_success_rate": 1.0,
+        "seen_median_recovery_latency_us": 100000,
+        "unseen_median_recovery_latency_us": 50000,
+        "generalization_gap": 0.0
+      },
+      "latency": {
+        "mean_observation_latency_us": 8000.0,
+        "max_observation_latency_us": 8000
+      }
+    }
+  }
+}

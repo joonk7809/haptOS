@@ -1,0 +1,10 @@
+# Final QA: Smoke Example Evidence
+
+The file `examples/robotics_path_smoke.py` provides a complete, artifact-light demonstration of the canonical robotics path.
+
+Path Steps Exercised:
+1. Sparse Sensor Ingress: Converts simulated taxel readings and proprioception into SI-unit ContactPatch objects via `SparseSensorIngressAdapter`.
+2. HAPTOS Semantic Runtime: Uses the `Renderer` (v2 semantic runtime) to generate `SensationParams` from the contact patches.
+3. Controller Observation: Derives controller-safe fields (slip_risk, contact_present, contact_transition, load_trend) from the semantics via `SemanticObservationAdapter`.
+
+This smoke test confirms that the middleware components are correctly integrated and can process a full sensor-to-observation frame.

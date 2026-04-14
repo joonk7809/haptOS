@@ -1,0 +1,15 @@
+# Task 18: Phase Gates for Robotics Expansion
+
+Expansion beyond the hand-level proving ground is gated on these explicit milestones from docs/robotics/ROBOTICS_PATH.md:
+
+Gate 1: Hardware Validation (Real-World Transfer)
+- Requirement: Demonstrate that a policy trained on HAPTOS semantics transfers to a physical robotic hand without retraining the semantic model.
+- Success: Physical grasp stabilization success rate > 80% under matched simulation perturbations.
+
+Gate 2: Multi-Contact / Full-Body Scaling
+- Requirement: Validate the contact_prioritizer and scalable_renderer under high-density robotics load (e.g., full-body tactile skin).
+- Success: Maintain < 20ms latency for 50+ simultaneous contacts with visible load-shedding policy.
+
+Gate 3: Temporal Semantic Integration
+- Requirement: Move beyond per-frame inference to richer temporal semantic traces (e.g., slip-onset prediction).
+- Success: Repeatable advantage in recovery latency (< 50ms) compared to per-frame baselines.

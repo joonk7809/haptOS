@@ -1,0 +1,15 @@
+# Task 18: Documentation Truthfulness Verification
+
+The HAPTOS documentation (README.md, docs/robotics/ROBOTICS_PATH.md) and examples (examples/robotics_path_smoke.py) claim to provide a truthful robotics path for hand-level grasp stabilization.
+
+Verification confirms:
+- The robotics path is explicitly limited to hand-level grasp stabilization in a deterministic simulation harness.
+- Current limitations are clearly called out, including:
+  - Results are fixture-driven and do not yet represent physical hardware performance.
+  - Inference is per-frame; longer-horizon temporal effects are not yet fully explored.
+  - No claim of whole-body, locomotion, or general manipulation readiness is made.
+  - Timing results use a deterministic load model, not wall-clock hardware timing.
+- The README warns that some examples and demos are not yet trusted turnkey paths due to missing assets (checkpoints/hand models).
+- docs/FULL_BODY_IMPLEMENTATION.md is correctly labeled as a design/spec document, not current implementation truth.
+
+The documentation accurately reflects the current state of the repository and its limitations.

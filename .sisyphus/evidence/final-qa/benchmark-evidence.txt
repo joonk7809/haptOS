@@ -1,0 +1,15 @@
+# Final QA: Comparative Benchmark Evidence
+
+The comparative benchmark results (from Task 14) provide empirical evidence for the advantage of HAPTOS semantics in grasp stabilization.
+
+Benchmark Configuration:
+- 6 episodes across rigid, low-friction, and compliant objects.
+- Comparison between `semantics`, `raw-contact`, and `feature-vector` observation modes.
+
+Headline Results:
+- Semantics Success Rate: 100%
+- Raw-Contact Success Rate: 0% (failed post-perturbation hold)
+- Feature-Vector Success Rate: 0% (failed post-perturbation hold)
+- Median Recovery Latency: 75ms for semantics vs 100ms for feature-vector (when it recovered).
+
+These results validate that the semantic abstraction provides a more stable and effective signal for robot policies than raw or low-level features.
