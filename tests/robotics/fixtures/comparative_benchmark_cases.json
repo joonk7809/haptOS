@@ -1,0 +1,146 @@
+{
+  "benchmark_version": "comparative_grasp_benchmark.v1",
+  "episodes": [
+    {
+      "episode_id": "rigid_seen_cylinder",
+      "split": "seen",
+      "perturbation_script_id": "rigid_easy_a",
+      "nominal_grip": 0.54,
+      "steps": 12,
+      "dt_us": 50000,
+      "object_fixture": {
+        "object_id": "rigid_cylinder_a",
+        "family": "rigid_primitives",
+        "geometry_class": "cylinder",
+        "size_bucket": "medium",
+        "nominal_mass_bucket": "medium",
+        "friction_bucket": "medium",
+        "compliance_bucket": "rigid",
+        "material_hint": 2
+      },
+      "perturbations": [
+        {"disturbance_type": "translation", "direction": "+x", "amplitude": 0.26, "start_step": 4, "duration_steps": 1},
+        {"disturbance_type": "translation", "direction": "-x", "amplitude": 0.22, "start_step": 5, "duration_steps": 1},
+        {"disturbance_type": "rotation", "direction": "+yaw", "amplitude": 0.18, "start_step": 7, "duration_steps": 1},
+        {"disturbance_type": "vertical", "direction": "-z", "amplitude": 0.16, "start_step": 8, "duration_steps": 1}
+      ]
+    },
+    {
+      "episode_id": "low_friction_seen_bottle",
+      "split": "seen",
+      "perturbation_script_id": "slick_medium_b",
+      "nominal_grip": 0.58,
+      "steps": 12,
+      "dt_us": 50000,
+      "object_fixture": {
+        "object_id": "slick_bottle_a",
+        "family": "low_friction_household_forms",
+        "geometry_class": "bottle",
+        "size_bucket": "medium",
+        "nominal_mass_bucket": "medium",
+        "friction_bucket": "low",
+        "compliance_bucket": "rigid",
+        "material_hint": 3
+      },
+      "perturbations": [
+        {"disturbance_type": "translation", "direction": "+y", "amplitude": 0.34, "start_step": 4, "duration_steps": 1},
+        {"disturbance_type": "translation", "direction": "-y", "amplitude": 0.31, "start_step": 5, "duration_steps": 1},
+        {"disturbance_type": "rotation", "direction": "-yaw", "amplitude": 0.24, "start_step": 6, "duration_steps": 1},
+        {"disturbance_type": "vertical", "direction": "-z", "amplitude": 0.2, "start_step": 8, "duration_steps": 1}
+      ]
+    },
+    {
+      "episode_id": "compliant_seen_foam",
+      "split": "seen",
+      "perturbation_script_id": "compliant_medium_c",
+      "nominal_grip": 0.49,
+      "steps": 12,
+      "dt_us": 50000,
+      "object_fixture": {
+        "object_id": "foam_block_a",
+        "family": "compliant_crushable_objects",
+        "geometry_class": "block",
+        "size_bucket": "medium",
+        "nominal_mass_bucket": "small",
+        "friction_bucket": "medium",
+        "compliance_bucket": "compliant",
+        "material_hint": 4
+      },
+      "perturbations": [
+        {"disturbance_type": "translation", "direction": "+x", "amplitude": 0.25, "start_step": 4, "duration_steps": 1},
+        {"disturbance_type": "rotation", "direction": "+yaw", "amplitude": 0.18, "start_step": 6, "duration_steps": 1},
+        {"disturbance_type": "vertical", "direction": "+z", "amplitude": 0.16, "start_step": 8, "duration_steps": 1}
+      ]
+    },
+    {
+      "episode_id": "rigid_unseen_box",
+      "split": "unseen",
+      "perturbation_script_id": "rigid_unseen_d",
+      "nominal_grip": 0.56,
+      "steps": 12,
+      "dt_us": 50000,
+      "object_fixture": {
+        "object_id": "rigid_box_b",
+        "family": "rigid_primitives",
+        "geometry_class": "box",
+        "size_bucket": "large",
+        "nominal_mass_bucket": "medium",
+        "friction_bucket": "medium",
+        "compliance_bucket": "rigid",
+        "material_hint": 5
+      },
+      "perturbations": [
+        {"disturbance_type": "translation", "direction": "+x", "amplitude": 0.3, "start_step": 4, "duration_steps": 1},
+        {"disturbance_type": "rotation", "direction": "-yaw", "amplitude": 0.22, "start_step": 7, "duration_steps": 1},
+        {"disturbance_type": "vertical", "direction": "-z", "amplitude": 0.18, "start_step": 8, "duration_steps": 1}
+      ]
+    },
+    {
+      "episode_id": "low_friction_unseen_case",
+      "split": "unseen",
+      "perturbation_script_id": "slick_unseen_e",
+      "nominal_grip": 0.6,
+      "steps": 12,
+      "dt_us": 50000,
+      "object_fixture": {
+        "object_id": "smooth_case_b",
+        "family": "low_friction_household_forms",
+        "geometry_class": "case",
+        "size_bucket": "small",
+        "nominal_mass_bucket": "small",
+        "friction_bucket": "low",
+        "compliance_bucket": "rigid",
+        "material_hint": 5
+      },
+      "perturbations": [
+        {"disturbance_type": "translation", "direction": "+y", "amplitude": 0.39, "start_step": 4, "duration_steps": 1},
+        {"disturbance_type": "translation", "direction": "-x", "amplitude": 0.33, "start_step": 5, "duration_steps": 1},
+        {"disturbance_type": "rotation", "direction": "+yaw", "amplitude": 0.26, "start_step": 6, "duration_steps": 1},
+        {"disturbance_type": "vertical", "direction": "-z", "amplitude": 0.22, "start_step": 8, "duration_steps": 1}
+      ]
+    },
+    {
+      "episode_id": "compliant_unseen_cup",
+      "split": "unseen",
+      "perturbation_script_id": "compliant_unseen_f",
+      "nominal_grip": 0.5,
+      "steps": 12,
+      "dt_us": 50000,
+      "object_fixture": {
+        "object_id": "deformable_cup_b",
+        "family": "compliant_crushable_objects",
+        "geometry_class": "cup",
+        "size_bucket": "medium",
+        "nominal_mass_bucket": "small",
+        "friction_bucket": "medium",
+        "compliance_bucket": "semi-compliant",
+        "material_hint": 4
+      },
+      "perturbations": [
+        {"disturbance_type": "translation", "direction": "-y", "amplitude": 0.28, "start_step": 4, "duration_steps": 1},
+        {"disturbance_type": "rotation", "direction": "-yaw", "amplitude": 0.2, "start_step": 6, "duration_steps": 1},
+        {"disturbance_type": "vertical", "direction": "+z", "amplitude": 0.18, "start_step": 8, "duration_steps": 1}
+      ]
+    }
+  ]
+}

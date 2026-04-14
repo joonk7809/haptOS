@@ -1,0 +1,344 @@
+{
+  "cases": [
+    {
+      "case_id": "nominal_grasp",
+      "trace": {
+        "trace_id": "nominal_grasp",
+        "version": "replay_contract.v1",
+        "metadata": {
+          "controller_condition": "semantics",
+          "object_id": "wood_block_nominal",
+          "environment": "replay"
+        },
+        "records": [
+          {
+            "sequence_id": 1,
+            "stage": "normalized_contact",
+            "timestamp_us": 100000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.8,
+                "force_shear": [0.02, 0.0],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.0001,
+                "material_hint": 2,
+                "timestamp_us": 100000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 2,
+            "stage": "normalized_contact",
+            "timestamp_us": 110000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.9,
+                "force_shear": [0.03, 0.01],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.00011,
+                "material_hint": 2,
+                "timestamp_us": 110000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 3,
+            "stage": "normalized_contact",
+            "timestamp_us": 130000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.95,
+                "force_shear": [0.02, 0.0],
+                "velocity": [0.0005, 0.0, 0.0],
+                "contact_area": 0.00011,
+                "material_hint": 2,
+                "timestamp_us": 130000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "perturbation",
+      "trace": {
+        "trace_id": "perturbation",
+        "version": "replay_contract.v1",
+        "metadata": {
+          "controller_condition": "semantics",
+          "object_id": "cylinder_perturbed",
+          "environment": "replay"
+        },
+        "records": [
+          {
+            "sequence_id": 1,
+            "stage": "normalized_contact",
+            "timestamp_us": 100000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.85,
+                "force_shear": [0.04, 0.0],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.00012,
+                "material_hint": 5,
+                "timestamp_us": 100000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 2,
+            "stage": "normalized_contact",
+            "timestamp_us": 130000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.9,
+                "force_shear": [0.03, 0.0],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.00012,
+                "material_hint": 5,
+                "timestamp_us": 130000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 3,
+            "stage": "normalized_contact",
+            "timestamp_us": 140000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.92,
+                "force_shear": [0.25, 0.12],
+                "velocity": [0.03, 0.0, 0.0],
+                "contact_area": 0.00012,
+                "material_hint": 5,
+                "timestamp_us": 140000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 4,
+            "stage": "normalized_contact",
+            "timestamp_us": 170000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.88,
+                "force_shear": [0.05, 0.01],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.00012,
+                "material_hint": 5,
+                "timestamp_us": 170000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "contact_loss",
+      "trace": {
+        "trace_id": "contact_loss",
+        "version": "replay_contract.v1",
+        "metadata": {
+          "controller_condition": "semantics",
+          "object_id": "glass_release",
+          "environment": "replay"
+        },
+        "records": [
+          {
+            "sequence_id": 1,
+            "stage": "normalized_contact",
+            "timestamp_us": 100000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.8,
+                "force_shear": [0.02, 0.0],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.00009,
+                "material_hint": 3,
+                "timestamp_us": 100000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 2,
+            "stage": "normalized_contact",
+            "timestamp_us": 130000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.85,
+                "force_shear": [0.02, 0.0],
+                "velocity": [0.001, 0.0, 0.0],
+                "contact_area": 0.00009,
+                "material_hint": 3,
+                "timestamp_us": 130000
+              },
+              "metadata": {
+                "normalization_mode": "measured"
+              }
+            }
+          },
+          {
+            "sequence_id": 3,
+            "stage": "normalized_contact",
+            "timestamp_us": 140000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.2,
+                "force_shear": [0.0, 0.0],
+                "velocity": [0.0, 0.0, 0.0],
+                "contact_area": 0.00003,
+                "material_hint": 3,
+                "timestamp_us": 140000
+              },
+              "metadata": {
+                "normalization_mode": "held"
+              }
+            }
+          },
+          {
+            "sequence_id": 4,
+            "stage": "normalized_contact",
+            "timestamp_us": 150000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.0,
+                "force_shear": [0.0, 0.0],
+                "velocity": [0.0, 0.0, 0.0],
+                "contact_area": 0.0,
+                "material_hint": 3,
+                "timestamp_us": 150000
+              },
+              "metadata": {
+                "normalization_mode": "held"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "sparse_input_degradation",
+      "trace": {
+        "trace_id": "sparse_input_degradation",
+        "version": "replay_contract.v1",
+        "metadata": {
+          "controller_condition": "semantics",
+          "object_id": "low_information_grasp",
+          "environment": "replay"
+        },
+        "records": [
+          {
+            "sequence_id": 1,
+            "stage": "normalized_contact",
+            "timestamp_us": 100000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.15,
+                "force_shear": [0.0, 0.0],
+                "velocity": [0.0, 0.0, 0.0],
+                "contact_area": 0.0,
+                "material_hint": 0,
+                "timestamp_us": 100000
+              },
+              "metadata": {
+                "normalization_mode": "defaulted",
+                "defaults_applied": [
+                  "force_shear",
+                  "velocity",
+                  "contact_area",
+                  "material_hint"
+                ]
+              }
+            }
+          },
+          {
+            "sequence_id": 2,
+            "stage": "normalized_contact",
+            "timestamp_us": 115000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.18,
+                "force_shear": [0.0, 0.0],
+                "velocity": [0.0, 0.0, 0.0],
+                "contact_area": 0.0,
+                "material_hint": 0,
+                "timestamp_us": 115000
+              },
+              "metadata": {
+                "normalization_mode": "defaulted",
+                "defaults_applied": [
+                  "force_shear",
+                  "velocity",
+                  "contact_area",
+                  "material_hint"
+                ]
+              }
+            }
+          },
+          {
+            "sequence_id": 3,
+            "stage": "normalized_contact",
+            "timestamp_us": 135000,
+            "data": {
+              "patch": {
+                "body_part_id": 10,
+                "force_normal": 0.12,
+                "force_shear": [0.0, 0.0],
+                "velocity": [0.0, 0.0, 0.0],
+                "contact_area": 0.0,
+                "material_hint": 0,
+                "timestamp_us": 135000
+              },
+              "metadata": {
+                "normalization_mode": "defaulted",
+                "defaults_applied": [
+                  "force_shear",
+                  "velocity",
+                  "contact_area",
+                  "material_hint"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

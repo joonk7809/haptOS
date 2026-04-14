@@ -1,0 +1,137 @@
+{
+  "cases": [
+    {
+      "case_id": "aggregated_measured_cluster",
+      "frame": {
+        "sequence_id": 11,
+        "source_timestamp_us": 100000,
+        "ingress_timestamp_us": 101000,
+        "normalization_mode": "aggregated",
+        "object_id": "wood_block",
+        "missing_taxel_ids": [],
+        "proprio": {
+          "surface_velocities_m_s": {
+            "digit_a_pad": [0.002, 0.0, -0.001]
+          }
+        },
+        "tactile": [
+          {"taxel_id": "a0", "raw_value": 0.7, "tangential_force_n": [0.03, 0.01]},
+          {"taxel_id": "a1", "raw_value": 0.5, "tangential_force_n": [0.02, 0.0]}
+        ]
+      },
+      "expected": {
+        "patch": {
+          "body_part_id": 10,
+          "force_normal": 1.2,
+          "force_shear": [0.05, 0.01],
+          "velocity": [0.002, 0.0, -0.001],
+          "contact_area": 0.0001,
+          "material_hint": 2,
+          "timestamp_us": 101000
+        },
+        "metadata": {
+          "source_frame_id": "digit_a_contact",
+          "robot_link_name": "digit_a_link",
+          "contributing_taxel_ids": ["a0", "a1"],
+          "missing_taxel_ids": [],
+          "calibration_version": "fixture.v1",
+          "source_timestamp_us": 100000,
+          "ingress_timestamp_us": 101000,
+          "staleness_us": 1000,
+          "normalization_mode": "aggregated",
+          "overall_confidence": 0.97,
+          "field_provenance": {
+            "force_normal": "measured",
+            "force_shear": "measured",
+            "velocity": "measured",
+            "contact_area": "measured",
+            "material_hint": "registry"
+          },
+          "defaults_applied": [],
+          "body_part_mapping": "measured",
+          "sidecar": {
+            "used": false,
+            "strategy_id": null,
+            "strategy_version": null,
+            "assisted_fields": []
+          }
+        }
+      }
+    },
+    {
+      "case_id": "defaulted_sparse_contact",
+      "frame": {
+        "sequence_id": 12,
+        "source_timestamp_us": 200000,
+        "ingress_timestamp_us": 205000,
+        "normalization_mode": "defaulted",
+        "object_id": null,
+        "missing_taxel_ids": ["b1"],
+        "proprio": {
+          "surface_velocities_m_s": {}
+        },
+        "tactile": [
+          {"taxel_id": "b0", "raw_value": 0.35, "tangential_force_n": null}
+        ]
+      },
+      "expected": {
+        "patch": {
+          "body_part_id": 3,
+          "force_normal": 0.175,
+          "force_shear": [0.0, 0.0],
+          "velocity": [0.0, 0.0, 0.0],
+          "contact_area": 0.0,
+          "material_hint": 0,
+          "timestamp_us": 205000
+        },
+        "metadata": {
+          "source_frame_id": "digit_b_contact",
+          "robot_link_name": "digit_b_link",
+          "contributing_taxel_ids": ["b0"],
+          "missing_taxel_ids": ["b1"],
+          "calibration_version": "fixture.v1",
+          "source_timestamp_us": 200000,
+          "ingress_timestamp_us": 205000,
+          "staleness_us": 5000,
+          "normalization_mode": "defaulted",
+          "overall_confidence": 0.300783,
+          "field_provenance": {
+            "force_normal": "measured",
+            "force_shear": "defaulted",
+            "velocity": "defaulted",
+            "contact_area": "defaulted",
+            "material_hint": "unknown"
+          },
+          "defaults_applied": ["force_shear", "velocity", "contact_area", "material_hint"],
+          "body_part_mapping": "inferred",
+          "sidecar": {
+            "used": false,
+            "strategy_id": null,
+            "strategy_version": null,
+            "assisted_fields": []
+          }
+        }
+      }
+    },
+    {
+      "case_id": "below_deadzone_omits_patch",
+      "frame": {
+        "sequence_id": 13,
+        "source_timestamp_us": 300000,
+        "ingress_timestamp_us": 300500,
+        "normalization_mode": "measured",
+        "object_id": "wood_block",
+        "missing_taxel_ids": [],
+        "proprio": {
+          "surface_velocities_m_s": {}
+        },
+        "tactile": [
+          {"taxel_id": "a0", "raw_value": 0.04, "tangential_force_n": null}
+        ]
+      },
+      "expected": {
+        "patches": 0
+      }
+    }
+  ]
+}

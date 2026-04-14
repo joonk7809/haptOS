@@ -1,0 +1,42 @@
+{
+  "manifest_version": "robotics_fixture_manifest.v1",
+  "fixture_groups": [
+    {
+      "fixture": "comparative_benchmark_cases.json",
+      "role": "transfer_benchmark",
+      "object_families": [
+        "rigid_primitives",
+        "low_friction_household_forms",
+        "compliant_crushable_objects"
+      ],
+      "perturbation_classes": ["translation", "rotation", "vertical"],
+      "transfer_split_labels": ["seen", "unseen"],
+      "sparsity_regimes": ["dense"],
+      "contact_uncertainty_coverage": ["low"],
+      "provenance": "repo-authored deterministic grasp benchmark fixture set; paired with Task 12/14 robotics harness coverage",
+      "artifact_class": "committed"
+    },
+    {
+      "fixture": "trace_cases.json",
+      "role": "replay_trace_contract",
+      "object_families": ["wood_block", "cylinder", "glass"],
+      "perturbation_classes": ["nominal_contact", "perturbation", "contact_loss"],
+      "transfer_split_labels": ["n/a"],
+      "sparsity_regimes": ["dense"],
+      "contact_uncertainty_coverage": ["measured", "held"],
+      "provenance": "repo-authored replay-contract fixtures used by robotics trace harness tests",
+      "artifact_class": "committed"
+    },
+    {
+      "fixture": "sparse_ingress_cases.json",
+      "role": "sparse_ingress_contract",
+      "object_families": ["wood_block", "unknown"],
+      "perturbation_classes": ["aggregation", "defaulting", "deadzone"],
+      "transfer_split_labels": ["n/a"],
+      "sparsity_regimes": ["aggregated", "sparse", "deadzone"],
+      "contact_uncertainty_coverage": ["measured", "defaulted", "omitted"],
+      "provenance": "repo-authored sparse ingress fixtures with deterministic provenance and defaulting rules",
+      "artifact_class": "committed"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Data & Models (large files - consider git-lfs for these)
+data/raw/
+data/processed/*.h5
+data/phase1_processed/*.h5
+data/phase2_processed/*.h5
+models/checkpoints/*.pt
+models/checkpoints/*.png
+
+# Logs (all generated files)
+logs/
+*.log
+
+# Firmware build artifacts
+firmware/*.elf
+firmware/*.hex
+firmware/.pio/
+
+# Test artifacts
+tests/*.png
+tests/*.wav
+tests/verify_cpp
+
+# Demo/example outputs
+*_demo.png
+*_demo.jpg
+*_output.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary
+*.tmp
+*.bak
