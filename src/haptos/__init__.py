@@ -16,7 +16,7 @@ What to trust today:
     - Semantic schemas: `ContactPatch`, `FilteredContact`, `SensationParams`, `SynthesisCommand`
     - Canonical internals: `inference.neural_renderer_v2`, `rendering.somatotopic_shaper`,
       `hardware.translators`
-    - Repo truth docs: `AGENTS.md`, `ARCHITECTURE.md`, `docs/MISSION.md`
+    - Repo truth docs: `ARCHITECTURE.md`, `docs/MISSION.md`
 """
 
 __version__ = "0.3.0"

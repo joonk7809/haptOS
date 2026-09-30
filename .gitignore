@@ -59,3 +59,6 @@ tests/verify_cpp
 .sisyphus/boulder.json
 .sisyphus/drafts/
 .sisyphus/notepads/task-*/
+
+# Local agent instructions
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]

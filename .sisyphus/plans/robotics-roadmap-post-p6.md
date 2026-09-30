@@ -29,7 +29,6 @@ Create a high-cadence, high-detail roadmap extending the current P1-P6 queue so 
 - Automated test posture: **tests-after**, with agent-executed QA still mandatory
 
 **Research Findings**:
-- `AGENTS.md:394-433` defines the active queue P1-P6 and confirms deeper post-P6 work should include embodied-intelligence workflows, retraining, and scaling only after the canonical platform is stabilized.
 - `docs/MISSION.md:25-42, 96-109, 188-201` makes embodied intelligence the first proving ground and requires architecture choices to stay legible in terms of manipulation, control, and transfer.
 - `docs/ENGINEERING_GUARDRAILS.md:17-37, 40-75, 92-106, 239-295` requires stable semantic boundaries, transfer-oriented evaluation, deterministic translation/safety, and anti-drift decision filters.
 - `docs/EXECUTION_PLAN.md:439-499` says embodied-intelligence expansion should happen only after a trustworthy runtime and validation spine exist.
@@ -206,7 +205,6 @@ Max Concurrent: 6
   - **Blocked By**: None
 
   **References**:
-  - `AGENTS.md:394-433` - Current P1-P7 queue; use this to position post-P6 work without skipping the active cleanup sequence.
   - `docs/MISSION.md:25-42` - Embodied intelligence is the first proving ground; use this to justify why robotics is in-scope without replacing the human-facing mission.
   - `docs/MISSION.md:152-201` - Non-negotiable design principles and decision filter; use these as the rationale source for boundary-setting language.
   - `docs/ENGINEERING_GUARDRAILS.md:17-37` - Canonical invariant; use this to justify why the semantic middle layer must remain stable.
@@ -407,7 +405,6 @@ Max Concurrent: 6
   - `src/core/schemas.py:SensationParams` - Source semantic object for downstream derivation.
   - `docs/MISSION.md:65-83` - Semantic layer must stay hardware-agnostic and measurable; derived observation must not replace the core abstraction.
   - `docs/ENGINEERING_GUARDRAILS.md:82-85` - Learned and deterministic responsibilities stay separate; the observation adapter should be deterministic first.
-  - `AGENTS.md` section describing the five channels of `SensationParams` - use channel meanings as the only legal derivation source.
 
   **Acceptance Criteria**:
   - [ ] Observation contract lists every derived field and its deterministic source from `SensationParams` / metadata.
@@ -1118,7 +1115,6 @@ Max Concurrent: 6
   - **Blocked By**: 2, 3, 7, 9, 12
 
   **References**:
-  - `AGENTS.md:420-423` - Artifact strategy is already a current priority; reuse that discipline for robotics fixtures.
   - `docs/ENGINEERING_GUARDRAILS.md:92-106, 220-237` - Transfer and artifact management are explicit engineering principles.
   - `tests/integration/test_scenarios.py` - Existing scenario-library mindset for organizing canonical cases.
   - `tests/phase2/test_multi_contact_hand.py` - Existing multi-contact fixture logic to extend.
@@ -1244,7 +1240,6 @@ Max Concurrent: 6
   - **Blocked By**: 6, 8, 11, 13
 
   **References**:
-  - `AGENTS.md` performance section - Current pipeline target is <15 ms total; robotics needs a stronger distributional latency story.
   - `src/inference/batched_renderer.py:65` - Batch inference path to stress.
   - `src/inference/scalable_renderer.py:132-139` - Existing batch-prioritization execution points.
   - `src/routing/contact_prioritizer.py:49` - Prioritization mechanism to expose under load.

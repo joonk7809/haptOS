@@ -44,7 +44,6 @@ ContactPatch -> FeatureExtractorV2 -> NeuralRenderer_v2 -> SensationParams
 
 If you are looking for the repo ground truth, start with:
 
-- `AGENTS.md`
 - `ARCHITECTURE.md`
 - `docs/MISSION.md`
 - `docs/ENGINEERING_GUARDRAILS.md`
@@ -170,11 +169,10 @@ So today, treat the examples as **illustrative**, not guaranteed out-of-the-box 
 
 ### Best current reading order
 
-1. `AGENTS.md`
-2. `ARCHITECTURE.md`
-3. `docs/MISSION.md`
-4. `docs/ENGINEERING_GUARDRAILS.md`
-5. `docs/EXECUTION_PLAN.md`
+1. `ARCHITECTURE.md`
+2. `docs/MISSION.md`
+3. `docs/ENGINEERING_GUARDRAILS.md`
+4. `docs/EXECUTION_PLAN.md`
 
 ### Best current code path to inspect
 
@@ -248,7 +246,6 @@ Not every passing test should be interpreted as platform truth.
 
 ## Documentation Map
 
-- `AGENTS.md` — repo ground truth for ongoing development
 - `ARCHITECTURE.md` — detailed architecture walkthrough
 - `docs/MISSION.md` — product/mission north star
 - `docs/ENGINEERING_GUARDRAILS.md` — anti-drift rules

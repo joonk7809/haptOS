@@ -22,7 +22,7 @@ Maps robot-specific taxels and proprioception into SI-unit `ContactPatch` object
 
 ### B. HAPTOS Semantic Runtime
 Converts physics into hardware-agnostic semantics.
-- **Contract**: [AGENTS.md](../../AGENTS.md)
+- **Architecture**: [Semantic pipeline](../../ARCHITECTURE.md#pipeline-architecture)
 - **Implementation**: `src/inference/neural_renderer_v2.py`
 - **Truth**: Uses the v2 neural renderer (27K params) to predict 14-dimensional `SensationParams`.
 
